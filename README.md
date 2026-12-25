@@ -106,11 +106,8 @@ include the same video in multiple regions.
 
 - `lambda/` - Ingestion, transformation and validation
 - `glue/` - PySpark ETL scripts
-- `athena/` - SQL analytics and validation queries
 - `architecture/` - Architecture diagram
 - `dashboards/` - QuickSight dashboard screenshots
-- `iam/` - Example IAM policies
-- `docs/` - Technical documentation
 
 ## Future Improvements
 
